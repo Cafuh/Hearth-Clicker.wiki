@@ -22,3 +22,4 @@ Ideas
 * Expansion Bosses that are harder + cost gold to fight but give better cards
 * Arena Bosses that give gold/dust + cards (completely random deck - "this deck's not too great", etc.) (random win chance) 
 * Can go down ranks if you lose
+* Random gold over time
