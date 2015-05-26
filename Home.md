@@ -13,3 +13,4 @@ Ideas
 * Each card has a weight towards winning, weight/100% win chance weight is chance to win 
 * Prestige system 
 * Random rank up in legend (anywhere from 25-200 ranks??) 
+* Store the cards a player has and give them dust if they already have the cards
