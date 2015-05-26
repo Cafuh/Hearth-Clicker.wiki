@@ -20,5 +20,5 @@ Ideas
 * Store the cards a player has and give them dust if they already have the cards
 * Can craft cards with dust
 * Expansion Bosses that are harder + cost gold to fight but give better cards
-* Arena Bosses that give gold/dust + cards (completely random deck) 
+* Arena Bosses that give gold/dust + cards (completely random deck - "this deck's not too great", etc.) 
 * Can go down ranks if you lose
