@@ -9,6 +9,7 @@ Ideas
 * Ranked packs - low rank packs give worse cards
 * "Boss" fight to rank up 
 * Limit on boss fight/Salt level - "Too salty right now" 
+* Transparent salt that becomes more opaque as you get more salty
 * As you level up, get gold faster + unlock ability to get more cards
 * Each card has a weight towards winning, weight/100% win chance weight is chance to win 
 * Prestige system 
