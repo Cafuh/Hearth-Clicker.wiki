@@ -14,3 +14,4 @@ Ideas
 * Prestige system 
 * Random rank up in legend (anywhere from 25-200 ranks??) 
 * Store the cards a player has and give them dust if they already have the cards
+* Can craft cards with dust
