@@ -11,3 +11,5 @@ Ideas
 * Limit on boss fight time - "Too salty right now" 
 * As you level up, get gold faster + unlock ability to get more cards
 * Each card has a weight towards winning, weight/100% win chance weight is chance to win 
+* Prestige system 
+* Random rank up in legend (anywhere from 25-200 ranks??) 
