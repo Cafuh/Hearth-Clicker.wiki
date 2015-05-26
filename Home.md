@@ -21,3 +21,4 @@ Ideas
 * Can craft cards with dust
 * Expansion Bosses that are harder + cost gold to fight but give better cards
 * Arena Bosses that give gold/dust + cards (completely random deck) 
+* Can go down ranks if you lose
