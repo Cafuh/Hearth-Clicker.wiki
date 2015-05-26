@@ -6,3 +6,4 @@ Ideas
 * Let user change css themes to card back
 * Use mana crystals in some way
 * Use dust in some way (upgrades???) 
+* Ranked packs - low rank packs give worse cards
