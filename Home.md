@@ -24,3 +24,4 @@ Ideas
 * Can go down ranks if you lose
 * Random gold over time
 * Expansion Card Packs that cost more but w/ better cards
+* Be able to buy more packs at once
